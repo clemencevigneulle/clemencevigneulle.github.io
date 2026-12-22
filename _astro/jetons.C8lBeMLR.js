@@ -1,0 +1,1 @@
+var e=(e,t=document.documentElement)=>getComputedStyle(t).getPropertyValue(e).trim();function t(t){let n=e(t);return(parseFloat(n)||0)*(n.endsWith(`ms`)?1:1e3)}var n=t=>e(t)||`linear`;export{t as n,e as r,n as t};
